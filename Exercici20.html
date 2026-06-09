@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 20: Eliminació d'Elements</title>
+</head>
+<body>
+    <h1>Exercici 20: Eliminació d'elements</h1>
+    
+    <ul id="llista">
+        <li>Element 1 <button onclick="eliminarElement(this)">Eliminar</button></li>
+        <li>Element 2 <button onclick="eliminarElement(this)">Eliminar</button></li>
+        <li>Element 3 <button onclick="eliminarElement(this)">Eliminar</button></li>
+        <li>Element 4 <button onclick="eliminarElement(this)">Eliminar</button></li>
+        <li>Element 5 <button onclick="eliminarElement(this)">Eliminar</button></li>
+    </ul>
+
+    <script>
+        function eliminarElement(btn) {
+            btn.parentElement.remove();
+        }
+    </script>
+</body>
+</html>

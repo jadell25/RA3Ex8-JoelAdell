@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 18: Copiar Text</title>
+</head>
+<body>
+    <h1>Exercici 18: Copiar text</h1>
+    
+    <input type="text" id="input" placeholder="Escriu aquí...">
+    <button onclick="copiarText()">Copiar</button>
+    
+    <p>Resultat: <span id="resultado"></span></p>
+
+    <script>
+        function copiarText() {
+            const input = document.getElementById('input').value;
+            document.getElementById('resultado').innerText = input;
+        }
+    </script>
+</body>
+</html>

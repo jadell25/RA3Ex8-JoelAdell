@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 8: Rastrejador de Tecles</title>
+</head>
+<body>
+    <h1>Exercici 8: Rastrejador de Tecles</h1>
+    
+    <p>Prem qualsevol tecla:</p>
+    
+    <h1 id="tecla">Prem una tecla...</h1>
+
+    <script>
+        document.addEventListener('keydown', function(event) {
+            document.getElementById('tecla').innerText = event.key.toUpperCase();
+        });
+    </script>
+</body>
+</html>

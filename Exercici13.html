@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 13: Selector de Tipus de Lletra</title>
+</head>
+<body>
+    <h1>Exercici 13: Selector de tipus de lletra</h1>
+    
+    <select onchange="cambiarFont(this.value)">
+        <option value="Arial">Arial</option>
+        <option value="Courier New">Courier New</option>
+        <option value="Times New Roman">Times New Roman</option>
+    </select>
+    
+    <div id="textoDemo">
+        <p>Aquesta és una mostra de text que canviarà de font.</p>
+    </div>
+
+    <script>
+        function cambiarFont(font) {
+            document.getElementById('textoDemo').style.fontFamily = font;
+        }
+    </script>
+</body>
+</html>

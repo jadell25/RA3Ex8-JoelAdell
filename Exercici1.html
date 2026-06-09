@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 1: Salutació Personalitzada</title>
+</head>
+<body>
+    <h1>Exercici 1: Salutació Personalitzada</h1>
+    
+    <input type="text" id="nom" placeholder="Escriu el teu nom">
+    <button onclick="saludar()">Saludar</button>
+    
+    <p id="missatge"></p>
+
+    <script>
+        function saludar() {
+            const nom = document.getElementById('nom').value;
+            document.getElementById('missatge').innerText = `Hola, ${nom}, benvingut/da!`;
+        }
+    </script>
+</body>
+</html>

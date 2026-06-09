@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 5: Llista de Tasques</title>
+</head>
+<body>
+    <h1>Exercici 5: Llista de Tasques Dinàmica</h1>
+    
+    <input type="text" id="inputTasca" placeholder="Escriu una tasca...">
+    <button onclick="afegirTasca()">Afegir</button>
+    
+    <ul id="listaTasques"></ul>
+
+    <script>
+        function afegirTasca() {
+            const input = document.getElementById('inputTasca');
+            const tasca = input.value;
+            
+            if (tasca.trim() === '') {
+                alert('Escriu una tasca');
+                return;
+            }
+            
+            const li = document.createElement('li');
+            li.innerText = tasca;
+            document.getElementById('listaTasques').appendChild(li);
+            
+            input.value = '';
+        }
+    </script>
+</body>
+</html>

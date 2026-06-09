@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 9: Estil en Temps Real</title>
+</head>
+<body>
+    <h1>Exercici 9: Estil en Temps Real</h1>
+    
+    <input type="text" id="input" placeholder="Escriu aquí..." oninput="cambiarEstilo()">
+    
+    <p id="parrafo">El text canviarà de color i mida</p>
+
+    <script>
+        function cambiarEstilo() {
+            const input = document.getElementById('input');
+            const parrafo = document.getElementById('parrafo');
+            const longitud = input.value.length;
+            
+            const colores = ['red', 'blue', 'green', 'purple', 'orange', 'pink'];
+            const colorAleatorio = colores[Math.floor(Math.random() * colores.length)];
+            
+            parrafo.innerText = input.value || 'El text canviarà de color i mida';
+            parrafo.style.color = colorAleatorio;
+            parrafo.style.fontSize = (16 + longitud) + 'px';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 15: Comptador de Caràcters</title>
+</head>
+<body>
+    <h1>Exercici 15: Comptador de caràcters</h1>
+    
+    <textarea id="textarea" oninput="comptarCaracters()"></textarea>
+    
+    <p>Caràcters: <span id="contador">0</span></p>
+
+    <script>
+        function comptarCaracters() {
+            const textarea = document.getElementById('textarea');
+            const count = textarea.value.length;
+            document.getElementById('contador').innerText = count;
+        }
+    </script>
+</body>
+</html>

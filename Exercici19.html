@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 19: Semàfor</title>
+    <style>
+        .luz {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 10px;
+        }
+        .gris {
+            background-color: gray;
+        }
+        .rojo {
+            background-color: red;
+        }
+        .amarillo {
+            background-color: yellow;
+        }
+        .verde {
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercici 19: Semàfor</h1>
+    
+    <div id="rojo" class="luz gris"></div>
+    <div id="amarillo" class="luz gris"></div>
+    <div id="verde" class="luz gris"></div>
+    
+    <button onclick="cambiarSemafo()">Canviar</button>
+
+    <script>
+        let estado = -1;
+        
+        function cambiarSemafo() {
+            // Apagar anterior
+            document.getElementById('rojo').className = 'luz gris';
+            document.getElementById('amarillo').className = 'luz gris';
+            document.getElementById('verde').className = 'luz gris';
+            
+            // Siguiente
+            estado = (estado + 1) % 3;
+            
+            const colores = ['rojo', 'amarillo', 'verde'];
+            document.getElementById(colores[estado]).className = `luz ${colores[estado]}`;
+        }
+    </script>
+</body>
+</html>

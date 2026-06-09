@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 14: Efecte Hover</title>
+    <style>
+        #quadrat {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercici 14: Efecte "Hover" amb JS</h1>
+    
+    <div id="quadrat"></div>
+
+    <script>
+        const quadrat = document.getElementById('quadrat');
+        
+        quadrat.addEventListener('mouseenter', function() {
+            this.style.backgroundColor = 'red';
+        });
+        
+        quadrat.addEventListener('mouseleave', function() {
+            this.style.backgroundColor = 'blue';
+        });
+    </script>
+</body>
+</html>

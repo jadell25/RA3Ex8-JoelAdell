@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 6: Validador</title>
+</head>
+<body>
+    <h1>Exercici 6: Validador de Formularis Bàsic</h1>
+    
+    <input type="number" id="edat" placeholder="Escriu la teva edat...">
+    <button onclick="validar()">Enviar</button>
+    
+    <p id="missatge"></p>
+
+    <script>
+        function validar() {
+            const edat = parseInt(document.getElementById('edat').value);
+            const missatge = document.getElementById('missatge');
+            
+            if (edat < 18) {
+                missatge.innerText = 'Ets menor d\'edat';
+                missatge.style.color = 'red';
+            } else {
+                missatge.innerText = 'Accés permès';
+                missatge.style.color = 'green';
+            }
+        }
+    </script>
+</body>
+</html>

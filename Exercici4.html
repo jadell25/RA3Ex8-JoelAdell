@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 4: Mostrar i Amagar</title>
+</head>
+<body>
+    <h1>Exercici 4: Mostrar i Amagar (Toggle)</h1>
+    
+    <button id="btnToggle" onclick="toggle()">Amagar</button>
+    
+    <p id="texto">
+        Aquest és un paràgraf de text que es pot mostrar o amagar.
+    </p>
+
+    <script>
+        let esVisible = true;
+        
+        function toggle() {
+            const btn = document.getElementById('btnToggle');
+            const texto = document.getElementById('texto');
+            
+            if (esVisible) {
+                texto.style.display = 'none';
+                btn.innerText = 'Mostrar';
+            } else {
+                texto.style.display = 'block';
+                btn.innerText = 'Amagar';
+            }
+            
+            esVisible = !esVisible;
+        }
+    </script>
+</body>
+</html>

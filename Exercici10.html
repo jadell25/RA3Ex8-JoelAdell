@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 10: Mode Fosc</title>
+    <style>
+        body {
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.dark {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercici 10: Mode Fosc (Dark Mode)</h1>
+    
+    <button id="btnModo" onclick="alternarModo()">Activar Mode Fosc</button>
+    
+    <p>Això és un paràgraf de prova que canviarà de color.</p>
+
+    <script>
+        let esModoFosc = false;
+        
+        function alternarModo() {
+            const btn = document.getElementById('btnModo');
+            
+            if (esModoFosc) {
+                document.body.classList.remove('dark');
+                btn.innerText = 'Activar Mode Fosc';
+            } else {
+                document.body.classList.add('dark');
+                btn.innerText = 'Activar Mode Clar';
+            }
+            
+            esModoFosc = !esModoFosc;
+        }
+    </script>
+</body>
+</html>

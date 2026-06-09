@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 17: Taula Dinàmica</title>
+</head>
+<body>
+    <h1>Exercici 17: Taula dinàmica</h1>
+    
+    <input type="number" id="files" value="3" min="1" max="10">
+    <input type="number" id="columnes" value="3" min="1" max="10">
+    
+    <button onclick="generarTaula()">Generar Taula</button>
+    
+    <div id="taula"></div>
+
+    <script>
+        function generarTaula() {
+            const files = parseInt(document.getElementById('files').value);
+            const columnes = parseInt(document.getElementById('columnes').value);
+            
+            let html = '<table border="1">';
+            
+            for (let i = 0; i < files; i++) {
+                html += '<tr>';
+                for (let j = 0; j < columnes; j++) {
+                    html += `<td>F${i+1}C${j+1}</td>`;
+                }
+                html += '</tr>';
+            }
+            
+            html += '</table>';
+            
+            document.getElementById('taula').innerHTML = html;
+        }
+        
+        generarTaula();
+    </script>
+</body>
+</html>

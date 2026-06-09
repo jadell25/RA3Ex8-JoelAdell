@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 12: Canvi de Tamany de Text</title>
+</head>
+<body>
+    <h1>Exercici 12: Canvi de tamany de text</h1>
+    
+    <p id="parrafo">Aquesta és una prova de text que es pot fer més gran o més petit.</p>
+    
+    <button onclick="augmentar()">+</button>
+    <button onclick="disminuir()">-</button>
+
+    <script>
+        let tamaño = 16;
+        
+        function augmentar() {
+            tamaño += 2;
+            document.getElementById('parrafo').style.fontSize = tamaño + 'px';
+        }
+        
+        function disminuir() {
+            if (tamaño > 10) {
+                tamaño -= 2;
+                document.getElementById('parrafo').style.fontSize = tamaño + 'px';
+            }
+        }
+    </script>
+</body>
+</html>

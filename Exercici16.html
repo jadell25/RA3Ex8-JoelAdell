@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 16: Interruptor de Bombeta</title>
+</head>
+<body>
+    <h1>Exercici 16: Interruptor de bombeta</h1>
+    
+    <img id="bombeta" src="https://via.placeholder.com/150?text=Bombeta+Apagada" alt="Bombeta">
+    
+    <button onclick="toggleBombeta()">Activar/Desactivar</button>
+
+    <script>
+        let luzEncendida = false;
+        
+        function toggleBombeta() {
+            const img = document.getElementById('bombeta');
+            
+            if (luzEncendida) {
+                img.src = 'https://via.placeholder.com/150?text=Bombeta+Apagada';
+            } else {
+                img.src = 'https://via.placeholder.com/150?text=Bombeta+Encesa';
+            }
+            
+            luzEncendida = !luzEncendida;
+        }
+    </script>
+</body>
+</html>

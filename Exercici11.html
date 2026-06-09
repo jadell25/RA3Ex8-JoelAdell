@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 11: Generador de Llistes</title>
+</head>
+<body>
+    <h1>Exercici 11: El generador de llistes</h1>
+    
+    <button onclick="afegirElement()">Afegir Element</button>
+    
+    <ul id="llista"></ul>
+
+    <script>
+        let contador = 0;
+        
+        function afegirElement() {
+            contador++;
+            
+            const li = document.createElement('li');
+            li.innerText = `Element número ${contador}`;
+            
+            document.getElementById('llista').appendChild(li);
+        }
+    </script>
+</body>
+</html>

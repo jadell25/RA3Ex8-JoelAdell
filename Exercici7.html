@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercici 7: Canvi d'Imatge</title>
+</head>
+<body>
+    <h1>Exercici 7: Canvi d'Imatge</h1>
+    
+    <img id="imatge" src="https://via.placeholder.com/200?text=Imatge+1" alt="Imatge">
+    
+    <button onclick="cambiarImagen()">Canviar Imatge</button>
+
+    <script>
+        let imagenActual = 1;
+        
+        function cambiarImagen() {
+            const img = document.getElementById('imatge');
+            
+            if (imagenActual === 1) {
+                img.src = 'https://via.placeholder.com/200?text=Imatge+2';
+                imagenActual = 2;
+            } else {
+                img.src = 'https://via.placeholder.com/200?text=Imatge+1';
+                imagenActual = 1;
+            }
+        }
+    </script>
+</body>
+</html>
